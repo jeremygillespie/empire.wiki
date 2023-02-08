@@ -1,5 +1,5 @@
 ### Descriptions of things in the universe
-* [The God-Emperor](./God-Emperor)
+* [The God-Emperor](./God‐Emperor)
 * [The Milky Way](./Milky-Way)
 
 ### Discussions of the mechanics of the universe
