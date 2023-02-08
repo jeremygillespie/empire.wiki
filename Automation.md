@@ -1,6 +1,6 @@
 Why not replace all the humans with robots?
 
-If the God-Emperor is so powerful, why can’t he just make better, more subservient versions of his subjects? That way he wouldn’t have to deal with politics and sociology, and our sci-fi universe would be boring.
+If [The God-Emperor](./God-Emperor) is so powerful, why can’t he just make better, more subservient versions of his subjects? That way he wouldn’t have to deal with politics and sociology, and our sci-fi universe would be boring.
 
 The answer is essentially the same as it is in the real world: He’s trying, but humans are nothing if not persistent. Societal inequality has reached unimaginable, exponential heights, but it’s ultimately still proportional to the scale of society. It’s safer to push the peasantry to the extremities of the galaxy than it is to eliminate them entirely. You can only disappear so many people before someone starts to take notice, and if enough people start to take notice, dissident consensus will develop and spread at the speed of light.
 
